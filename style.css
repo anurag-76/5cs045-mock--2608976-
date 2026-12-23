@@ -1,0 +1,23 @@
+h1{
+	text-align: center;
+	color: orange;
+	text-decoration-line: underline;
+}
+
+body{
+	background-color: lightgray;
+}
+
+.card{
+	display: flex;
+	flex-direction: row;
+	gap: 20px;
+	border: 2px solid orange;
+	padding: 10px 10px;
+	border-radius: 5px;
+	color: white;
+}
+
+form{
+	text-align: center;
+}
